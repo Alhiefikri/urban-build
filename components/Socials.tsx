@@ -30,8 +30,8 @@ const Socials = ({
   containerStyles,
   iconstyles,
 }: {
-  containerStyles: any;
-  iconstyles: any;
+  containerStyles?: any;
+  iconstyles?: any;
 }) => {
   return (
     <div className={`${containerStyles}`}>
