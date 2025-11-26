@@ -25,7 +25,9 @@ const statsData = [
 
 const Stats = () => {
   const ref = useRef(null);
-  const inView = useInView(ref, { treshold: 0.2 });
+  const inView = useInView(ref, { amount: 0.2 });
+
+
   return (
     <div className="mt-16 xl:mt-32 bg-primary py-10 w-full" ref={ref}>
       <div className="container mx-auto h-full">
